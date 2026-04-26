@@ -28,7 +28,7 @@ Connect the TCS34725 sensor to your micro:bit using I2C:
 1. Go to https://makecode.microbit.org/
 2. Click **New Project**
 3. Click **Extensions** under the gearwheel menu
-4. Enter your GitHub repository URL: `https://github.com/YOUR_USERNAME/pxt-tcs34725-fixed`
+4. Enter the GitHub repository URL: `https://github.com/sweig/pxt-tcs34725-fixed`
 5. Click the extension to add it to your project
 
 ### Option 2: Import URL

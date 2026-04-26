@@ -14,7 +14,7 @@ SCL      → Pin 19
 
 1. Go to https://makecode.microbit.org/
 2. Click **Extensions**
-3. Search: `https://github.com/YOUR_USERNAME/pxt-tcs34725-fixed`
+3. Search: `https://github.com/sweig/pxt-tcs34725-fixed`
 4. Click to add
 
 ## ⚡ Your First Program (1 minute)

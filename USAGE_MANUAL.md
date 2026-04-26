@@ -92,9 +92,9 @@ TCS34725 Module          BBC micro:bit
 
 1. Click the **gear icon** (⚙️) at the top right
 2. Select **"Extensions"**
-3. In the search box, enter your GitHub URL:
+3. In the search box, enter the GitHub URL:
    ```
-   https://github.com/YOUR_USERNAME/pxt-tcs34725-fixed
+   https://github.com/sweig/pxt-tcs34725-fixed
    ```
 4. Click on the extension card when it appears
 5. Wait for it to load (you'll see a progress bar)
