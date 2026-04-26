@@ -1,17 +1,14 @@
 {
     "name": "tcs34725-fixed",
-    "version": "1.0.0",
-    "description": "Fixed MakeCode extension for TCS34725 RGB Color Sensor with working C++ bindings",
+    "version": "1.0.1",
+    "description": "Fixed MakeCode extension for TCS34725 RGB Color Sensor - working TypeScript implementation",
     "license": "MIT",
     "dependencies": {
         "core": "*"
     },
     "files": [
         "README.md",
-        "main.ts",
-        "shim.cpp",
-        "Adafruit_TCS34725.h",
-        "Adafruit_TCS34725.cpp"
+        "tcs34725.ts"
     ],
     "testFiles": [
         "test.ts"
